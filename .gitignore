@@ -92,3 +92,8 @@ iOSInjectionProject/
 
 HeatWaveShelterApp/KeySet.swift
 HeatWaveShelterApp/shelter_seoul.csv
+
+# IDE·빌드·OS 파일
+.idea/
+*.iml
+.DS_Store
